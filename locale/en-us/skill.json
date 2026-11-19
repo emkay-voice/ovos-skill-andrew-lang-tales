@@ -3,7 +3,7 @@
   "source": "https://github.com/emkay-voice/ovos-skill-andrew-lang-tales",
   "package_name": "ovos-skill-andrew-lang-tales",
   "pip_spec": "ovos-skill-andrew-lang-tales",
-  "license": "GPL-3.0-or-later",
+  "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Andrew Lang Tales (provider)",
   "description": "Andrew Lang's Fairy Books provider for ovos-common-reading-pipeline-plugin. No standalone voice interface.",
