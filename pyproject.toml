@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-andrew-lang-tales"
+version = "0.2.0a1"
+description = "Andrew Lang's Fairy Books provider for ovos-common-reading-pipeline-plugin. No standalone voice interface."
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+authors = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "fairytales", "andrew", "lang", "gutenberg", "storytelling", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Home Automation",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "requests",
+    "bs4",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-andrew-lang-tales"
+Issues = "https://github.com/emkay-voice/ovos-skill-andrew-lang-tales/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-andrew-lang-tales/main/story-512.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-andrew-lang-tales.emkay-voice" = "ovos_skill_andrew_lang_tales:AndrewLangTales"
+
+[tool.setuptools]
+packages = ["ovos_skill_andrew_lang_tales"]
+
+[tool.setuptools.package-dir]
+ovos_skill_andrew_lang_tales = ""
+
+[tool.setuptools.package-data]
+ovos_skill_andrew_lang_tales = ["locale/**/*", "*.png"]

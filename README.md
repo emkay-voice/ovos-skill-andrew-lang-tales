@@ -6,7 +6,10 @@ delivering Andrew Lang's twelve "Coloured" Fairy Books.
 _"These fairy tales are the oldest stories in the world."_
 — Andrew Lang, preface to The Green Fairy Book
 
-[![Tests](https://github.com/andlo/ovos-skill-andrew-lang-tales/actions/workflows/test.yml/badge.svg)](https://github.com/andlo/ovos-skill-andrew-lang-tales/actions/workflows/test.yml)
+It is part of [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
+the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
+
+[![Build](https://github.com/emkay-voice/ovos-skill-andrew-lang-tales/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-andrew-lang-tales/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-andrew-lang-tales.svg)](https://pypi.org/project/ovos-skill-andrew-lang-tales/)
 
 > **This skill has no standalone voice interface.** It registers no
@@ -64,7 +67,7 @@ fetches the books again. When a fetch fails, that book is not asked for
 again for five minutes, and an older copy is read meanwhile if there is
 one. When the cache directory cannot be written, the last book fetched
 is kept in memory instead. Requests say who is asking:
-`ovos-skill-andrew-lang-tales/<version> (+https://github.com/andlo/ovos-skill-andrew-lang-tales)`.
+`ovos-skill-andrew-lang-tales/<version> (+https://github.com/emkay-voice/ovos-skill-andrew-lang-tales)`.
 
 What is read is the tale: paragraphs with the page's line wraps joined,
 and the rhymes line by line (they are `<pre>` blocks and used to be
