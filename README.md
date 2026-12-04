@@ -146,3 +146,7 @@ Scraping/extraction logic ported from
 
 ## Tags
 #stories #fairytales #gutenberg #provider
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
