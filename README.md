@@ -1,4 +1,4 @@
-# <img src='story-512.png' card_color='#2BB39A' width='50' height='50' style='vertical-align:bottom'/> Andrew Lang Tales (provider)
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-andrew-lang-tales/main/story-512.png' card_color='#2BB39A' width='50' height='50' style='vertical-align:bottom'/> Andrew Lang Tales (provider)
 
 A *provider* skill for [ovos-common-reading-pipeline-plugin](https://github.com/andlo/ovos-common-reading-pipeline-plugin),
 delivering Andrew Lang's twelve "Coloured" Fairy Books.
