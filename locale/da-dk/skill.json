@@ -1,0 +1,19 @@
+{
+  "skill_id": "ovos-skill-andrew-lang-tales.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-andrew-lang-tales",
+  "package_name": "ovos-skill-andrew-lang-tales",
+  "pip_spec": "ovos-skill-andrew-lang-tales",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Andrew Lang Eventyr (udbyder)",
+  "description": "Andrew Langs eventyrbøger, udbyder til ovos-common-reading-pipeline-plugin. Ingen selvstændig stemmegrænseflade. Kun på engelsk, ingen oversættelse.",
+  "examples": [],
+  "tags": [
+    "entertainment",
+    "stories",
+    "fairytales",
+    "gutenberg",
+    "provider"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-andrew-lang-tales/main/story-512.png"
+}
