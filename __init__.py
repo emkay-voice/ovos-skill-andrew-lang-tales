@@ -8,7 +8,7 @@ full protocol - this skill has no standalone voice interface, it needs
 the pipeline plugin installed and configured to be useful.
 
 The story INDEX (title/book/author/anchor per story) is bundled with
-this package (see locale/en-us/index.json) rather than scraped live -
+this package (see locale/en-US/index.json) rather than scraped live -
 browsing/matching needs no internet at all. Internet is only needed when
 actually fetching a specific story's text from Project Gutenberg.
 """
@@ -462,7 +462,7 @@ class AndrewLangTales(OVOSSkill):
 
     @classproperty
     def runtime_requirements(self):
-        # the story index is bundled (see locale/en-us/index.json) -
+        # the story index is bundled (see locale/en-US/index.json) -
         # browsing/matching needs no internet. Internet is only needed
         # when actually fetching a specific story's text, handled
         # per-request with a graceful fallback (see handle_fetch_content).
@@ -508,7 +508,12 @@ class AndrewLangTales(OVOSSkill):
         self._announce_vocabulary()
 
     def _index_path_for_lang(self, lang):
-        return os.path.join(os.path.dirname(__file__), "locale", lang, "index.json")
+        """locale/<lang>/index.json, the folder found whatever the case of the
+        tag: "en-us" is locale/en-US (emkay-voice/design#5)."""
+        base = os.path.join(os.path.dirname(__file__), "locale")
+        names = os.listdir(base) if os.path.isdir(base) else []
+        folder = next((n for n in names if n.lower() == lang.lower()), lang)
+        return os.path.join(base, folder, "index.json")
 
     def _load_index(self):
         # only en-us is bundled, and it is the one to load whatever the
