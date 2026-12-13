@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build locale/en-us/index.json from Andrew Lang's Fairy Books master
+"""Build locale/en-US/index.json from Andrew Lang's Fairy Books master
 index (Project Gutenberg ebook #30580, produced by David Widger).
 
 This is a one-time/occasional *build-time* script, not something the skill
@@ -19,7 +19,7 @@ import requests
 from bs4 import BeautifulSoup
 
 INDEX_URL = "https://www.gutenberg.org/files/30580/30580-h/30580-h.htm"
-OUT_PATH = Path(__file__).resolve().parents[1] / "locale" / "en-us" / "index.json"
+OUT_PATH = Path(__file__).resolve().parents[1] / "locale" / "en-US" / "index.json"
 
 BOOK_NAMES = [
     "Blue Fairy Book", "Red Fairy Book", "Yellow Fairy Book",

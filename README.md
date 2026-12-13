@@ -39,7 +39,7 @@ pip install ovos-skill-andrew-lang-tales ovos-common-reading-pipeline-plugin
 
 Unlike the other providers here, the story index (title, book, author,
 Project Gutenberg anchor per story) is **bundled with this package**
-(`locale/en-us/index.json`), not scraped live - browsing/matching needs
+(`locale/en-US/index.json`), not scraped live - browsing/matching needs
 no internet at all. Only fetching a specific story's actual text (once
 chosen) needs a live request to Project Gutenberg.
 
